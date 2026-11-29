@@ -5,9 +5,6 @@
 (function () {
   "use strict";
 
-  const year = document.getElementById("year");
-  if (year) year.textContent = new Date().getFullYear();
-
   /* --- Menú móvil --- */
   const toggle = document.getElementById("menu-toggle");
   const nav = document.getElementById("nav");
