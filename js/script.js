@@ -1,6 +1,6 @@
 /* POPE · Claudia Fernández Vega
-   Interacciones mínimas: menú móvil, resaltado de navegación
-   y utilidad para copiar el email. Sin animaciones. */
+   Interacciones mínimas: menú móvil, resaltado de navegación,
+   volver arriba y copiar el email. Sin animaciones. */
 
 (function () {
   "use strict";
@@ -50,6 +50,16 @@
       { rootMargin: "-35% 0px -60% 0px", threshold: 0 }
     );
     sections.forEach(function (section) { navObserver.observe(section); });
+  }
+
+  /* --- Volver arriba --- */
+  const backToTop = document.getElementById("back-to-top");
+  if (backToTop) {
+    backToTop.addEventListener("click", function (event) {
+      event.preventDefault();
+      window.scrollTo(0, 0);
+      history.replaceState(null, "", location.pathname + location.search);
+    });
   }
 
   /* --- Copiar email --- */
