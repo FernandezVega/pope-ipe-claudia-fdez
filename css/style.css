@@ -554,18 +554,23 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .copy-feedback { min-height: 1.2em; margin: 12px 0 0; color: var(--primary-deep); font-size: 0.85rem; }
 
 /* ---------- Footer ---------- */
-.site-footer { border-top: 1px solid var(--border); padding: 26px 0; background: #e7efe6; }
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, .14);
+  padding: 26px 0;
+  background: var(--primary-deep);
+  color: #eef4ea;
+}
 .footer-wrap {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 16px;
-  color: var(--muted);
+  color: rgba(255, 255, 255, .86);
   font-size: 0.85rem;
 }
 .footer-wrap p { margin: 0; }
 .footer-wrap > :last-child { text-align: right; }
-.footer-wrap a:hover { color: var(--primary); }
+.footer-wrap a:hover { color: #fff; }
 
 /* Sin animaciones: los cambios de estado son inmediatos. */
 
