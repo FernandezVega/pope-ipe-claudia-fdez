@@ -1,23 +1,17 @@
-/* =========================================================
-   POPE · Claudia Fernández Vega
-   Paleta alegre y natural: crema, verde bosque, salvia y mostaza.
-   Una sola página, responsive, preparada para GitHub Pages.
-   ========================================================= */
-
 :root {
-  --bg: #f8f8f2;              /* crema con punto verde */
-  --bg-soft: #eef4ea;         /* salvia muy suave */
-  --bg-alt: #f1f5f0;          /* verde niebla */
+  --bg: #f8f8f2;
+  --bg-soft: #eef4ea;
+  --bg-alt: #f1f5f0;
   --surface: rgba(255, 255, 255, 0.84);
   --surface-strong: rgba(255, 255, 255, 0.96);
   --border: rgba(42, 84, 62, 0.13);
-  --text: #2c3a31;            /* verde bosque oscuro */
+  --text: #2c3a31;
   --muted: #6d7b70;
-  --primary: #2f6b4f;         /* verde bosque: texto y enlaces */
-  --primary-bright: #4f8f6b;  /* salvia intensa: gradientes */
+  --primary: #2f6b4f;
+  --primary-bright: #4f8f6b;
   --primary-deep: #24563f;
-  --sage-soft: #8fb59a;       /* salvia clara */
-  --accent: #d9a441;          /* mostaza cálido */
+  --sage-soft: #8fb59a;
+  --accent: #d9a441;
   --radius: 20px;
   --radius-sm: 12px;
   --container: 1120px;
@@ -79,7 +73,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .small { font-size: 0.9rem; }
 .separator { color: var(--accent); margin: 0 6px; font-weight: 700; }
 
-/* ---------- Botones ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -111,7 +104,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .btn-small { min-height: 38px; padding: 8px 16px; font-size: 0.88rem; }
 
-/* ---------- Cabecera ---------- */
 .site-header {
   position: sticky;
   top: 0;
@@ -166,7 +158,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-radius: 2px;
 }
 
-/* ---------- Hero ---------- */
 .hero {
   position: relative;
   overflow: hidden;
@@ -289,7 +280,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-visual .quick-facts dd { font-size: 0.9rem; }
 .hero-visual .hero-card-note { margin-top: 12px; font-size: 0.8rem; }
 
-/* ---------- Secciones ---------- */
 .section { padding: clamp(70px, 9vw, 110px) 0; }
 .section:target { padding-top: 12px; }
 .section-alt {
@@ -351,7 +341,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-weight: 800;
 }
 
-/* ---------- Competencias ---------- */
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -369,7 +358,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .chips.compact li { font-size: 0.8rem; padding: 5px 11px; }
 
-/* ---------- Rueda ---------- */
 .wheel-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
@@ -411,7 +399,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .score-text li:last-child { margin-bottom: 0; }
 .score-text strong { color: var(--primary-deep); }
 
-/* ---------- Proyectos ---------- */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -435,7 +422,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   text-transform: uppercase;
   letter-spacing: .05em;
 }
-.badge-muted { background: rgba(217, 164, 65, .14); border-color: rgba(217, 164, 65, .28); color: #7d5d1a; }
 .project-year { color: var(--muted); font-size: 0.82rem; }
 .project-card h3 { margin: 0; font-size: 1.5rem; }
 .project-card p { margin: 0; color: var(--muted); }
@@ -480,7 +466,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .project-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
 .project-actions a[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
 
-/* ---------- Timeline ---------- */
 .timeline { position: relative; padding-left: 26px; }
 .timeline::before {
   content: "";
@@ -517,14 +502,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .timeline-place { margin: 0 0 8px; color: var(--muted); font-size: 0.9rem; font-weight: 600; }
 .timeline-item p:last-child { margin: 0; color: var(--muted); }
 
-/* ---------- Formación ---------- */
 .edu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .edu-card { display: flex; flex-direction: column; gap: 8px; }
 .edu-date { color: var(--primary); font-size: 0.8rem; font-weight: 700; }
 .edu-card h3 { margin: 0; font-size: 1.05rem; line-height: 1.35; }
 .edu-card p { margin: 0; }
 
-/* ---------- Contacto ---------- */
 .contact {
   background:
     radial-gradient(700px 400px at 82% 118%, rgba(79, 143, 107, .18), transparent 65%),
@@ -553,7 +536,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .copy-feedback { min-height: 1.2em; margin: 12px 0 0; color: var(--primary-deep); font-size: 0.85rem; }
 
-/* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid rgba(255, 255, 255, .14);
   padding: 26px 0;
@@ -572,9 +554,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .footer-wrap > :last-child { text-align: right; }
 .footer-wrap a:hover { color: #fff; }
 
-/* Sin animaciones: los cambios de estado son inmediatos. */
-
-/* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .menu-toggle { display: block; }
   .nav {

@@ -1,11 +1,6 @@
-/* POPE · Claudia Fernández Vega
-   Interacciones mínimas: menú móvil, resaltado de navegación,
-   volver arriba y copiar el email. Sin animaciones. */
-
 (function () {
   "use strict";
 
-  /* --- Menú móvil --- */
   const toggle = document.getElementById("menu-toggle");
   const nav = document.getElementById("nav");
 
@@ -25,7 +20,6 @@
     });
   }
 
-  /* --- Resaltar sección activa --- */
   const links = Array.from(document.querySelectorAll(".nav > a[href^='#']"));
   const sections = links
     .map(function (link) {
@@ -49,7 +43,6 @@
     sections.forEach(function (section) { navObserver.observe(section); });
   }
 
-  /* --- Volver arriba --- */
   const backToTop = document.getElementById("back-to-top");
   if (backToTop) {
     backToTop.addEventListener("click", function (event) {
@@ -59,7 +52,6 @@
     });
   }
 
-  /* --- Copiar email --- */
   const copyButton = document.getElementById("copy-email");
   const feedback = document.getElementById("copy-feedback");
   const email = "claudia.fdez.vega@gmail.com";
