@@ -13,19 +13,13 @@ pope fol/
 │   ├── rueda-empleabilidad.png   # Tu nueva rueda, renderizada desde el PDF
 │   ├── CV_Claudia_Fdez_Vega.pdf  # CV descargable desde la web
 │   ├── transjlopez-web.jpg       # Captura del proyecto de WordPress
-│   └── foto-claudia.jpg          # Tu foto (hero y Sobre mí)
+│   └── foto-claudia.jpg          # Tu foto (bloque ficha rápida + foto)
 └── README.md                  # Estas instrucciones
 ```
 
 ## Verla en local
 
-Abre `index.html` en el navegador, o desde esta carpeta:
-
-```powershell
-python -m http.server 8000
-```
-
-Y visita `http://localhost:8000`.
+Abre `index.html` con doble clic en tu navegador. Si usas VS Code, instala la extensión **Live Server** y pulsa **Go Live**; verás la web en `http://127.0.0.1:5500`. No necesitas instalar nada más ni levantar ningún servidor.
 
 ## Publicar en GitHub Pages
 
@@ -39,13 +33,19 @@ Y visita `http://localhost:8000`.
    cd "C:\Users\nicol\Desktop\pope fol"
    git init
    git config user.name "Claudia Fernández Vega"
-   git config user.email "claudia.fdez.vega@gmail.com"
+   git config user.email "354412067+FernandezVega@users.noreply.github.com"
    git add .
    git commit -m "POPE inicial"
    git branch -M main
    git remote add origin git@github-personal:FernandezVega/pope-ipe-claudia-fdez.git
    git push -u origin main
    ```
+
+   > Si el commit ya se creó con otro correo, `git config` no lo cambia. Corrígelo antes de pushear:
+   > ```powershell
+   > git commit --amend --no-edit --reset-author
+   > git push -u origin main
+   > ```
 
    Usa el alias SSH `github-personal` (está en `~/.ssh/config` y apunta a tu clave personal).  
    Si el remote ya existiera, cambia `git remote add` por:
@@ -91,7 +91,7 @@ Busca en `index.html` los comentarios `<!-- EDITAR: ... -->`:
 - **Reflexión final:** la ficha incluye tres preguntas de reflexión. No están en la web; puedes entregarlas aparte en la plataforma o añadir una sección corta si la profesora la pide en el portfolio.
 - **Rueda de empleabilidad:** nueva gráfica y puntuaciones en texto plano, sin barras y sin nota adicional.
 - **Teléfono:** decidido no publicarlo. Se queda comentado en el HTML de contacto; no aparece en la web.
-- **Foto:** en el hero, ficha rápida y foto van juntas en horizontal dentro de la columna derecha, con la foto a la derecha y un 10% más pequeña. Si quieres cambiar el tamaño o el recorte, edita `.hero-photo` y `.hero-visual` en `css/style.css`.
+- **Foto:** ficha rápida y foto van juntas en horizontal en un bloque situado justo encima de *Sobre mí*, con la foto a la derecha. Si quieres cambiar tamaño o recorte, edita `.hero-photo` y `.hero-visual` en `css/style.css`.
 - **Texto personal:** el párrafo marcado en *Sobre mí* es una sugerencia; cámbialo por lo que quieras contar.
 - **Entrega final:** cuando esté publicado, entrega el enlace de GitHub Pages en la plataforma del módulo.
 
