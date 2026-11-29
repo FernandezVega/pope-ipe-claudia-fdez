@@ -12,6 +12,7 @@ pope fol/
 ├── assets/
 │   ├── rueda-empleabilidad.png   # Tu nueva rueda, renderizada desde el PDF
 │   ├── CV_Claudia_Fdez_Vega.pdf  # CV descargable desde la web
+│   ├── Carta_presentacion_Claudia_Fdez_Vega.pdf  # Carta descargable
 │   ├── transjlopez-web.jpg       # Captura del proyecto de WordPress
 │   └── foto-claudia.jpg          # Tu foto (bloque ficha rápida + foto)
 └── README.md                  # Estas instrucciones
@@ -97,6 +98,6 @@ Busca en `index.html` los comentarios `<!-- EDITAR: ... -->`:
 
 ## Notas
 
-- Los enlaces a GitHub, LinkedIn y CV usan rutas relativas/absolutas correctas, así que funcionan tanto en local como en GitHub Pages.
+- Los enlaces a GitHub, LinkedIn, CV y carta de presentación usan rutas relativas/absolutas correctas, así que funcionan tanto en local como en GitHub Pages.
 - No hace falta JavaScript para ver el contenido; la web sigue siendo legible si el JS falla.
 - Si cambias el nombre del repo, no tienes que tocar los archivos: las rutas internas son relativas.
